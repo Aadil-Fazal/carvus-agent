@@ -1,0 +1,10 @@
+{
+  "supabaseUrl": "https://juwvqsqhygldnzndhqdn.supabase.co",
+  "supabaseKey": "sb_publishable_NwU_7l7PORTMQ0E0vWHLrg_xYQ3qQa9",
+  "username": "Aadil Fazal",
+  "email": "aadilfazalb4u@gmail.com",
+  "useExternalTerminal": true,
+  "autoAccept": true,
+  "defaultModel": "gemma2-9b-it",
+  "debug": true
+}

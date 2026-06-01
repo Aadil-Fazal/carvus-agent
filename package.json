@@ -1,0 +1,48 @@
+{
+  "name": "carvus-agent",
+  "version": "1.0.0",
+  "description": "AI-powered CLI coding agent completely for free built by Aadil Fazal For the Vibe coding community",
+  "type": "module",
+  "bin": {
+    "carvus": "bin/carvus.js"
+  },
+  "scripts": {
+    "start": "node bin/carvus.js pull",
+    "audit": "npm audit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "chess_app",
+    "carvus_chess.html",
+    "terms.md",
+    "README.md"
+  ],
+  "author": "Aadil Fazal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aadil-Fazal/carvus-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aadil-Fazal/carvus-agent/issues"
+  },
+  "homepage": "https://github.com/Aadil-Fazal/carvus-agent#readme",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "ai",
+    "agent",
+    "developer-tools",
+    "agent"
+  ],
+  "dependencies": {
+    "@supabase/ssr": "^0.10.2",
+    "@supabase/supabase-js": "^2.104.1",
+    "chalk": "^5.6.2",
+    "chess.js": "^1.4.0",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^8.0.7"
+  },
+  "main": "index.js"
+}
