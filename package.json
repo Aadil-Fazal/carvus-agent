@@ -1,6 +1,6 @@
 {
   "name": "carvus-agent",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AI-powered CLI coding agent completely for free built by Aadil Fazal For the Vibe coding community",
   "type": "module",
   "bin": {
@@ -16,6 +16,7 @@
     "lib",
     "chess_app",
     "carvus_chess.html",
+    "mission_control.html",
     "terms.md",
     "README.md"
   ],

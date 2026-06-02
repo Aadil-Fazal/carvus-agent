@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=CARVUS%20AGENT&fontAlign=50&fontAlignY=38&fontSize=60&animation=fadeIn&color=0:FF7F50,50:2B2B2B,100:101010&fontColor=F5F5F5&desc=V1.0.0%20-%20CLI%20Agent%20Coding%20Terminal&descAlignY=63&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=CARVUS%20AGENT&fontAlign=50&fontAlignY=38&fontSize=60&animation=fadeIn&color=0:FF7F50,50:2B2B2B,100:101010&fontColor=F5F5F5&desc=V1.1.0%20-%20CLI%20Agent%20Coding%20Terminal&descAlignY=63&descSize=18" />
 
 <br>
 
@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Version-5.1.0-FF7F50?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Version-1.1.0-FF7F50?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Core-Node.js-242424?style=for-the-badge&logo=node.js&logoColor=8CC84B" />
 <img src="https://img.shields.io/badge/Aesthetics-Premium-242424?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC" />
 <img src="https://img.shields.io/badge/License-MIT-242424?style=for-the-badge" />
