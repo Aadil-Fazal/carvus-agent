@@ -1,0 +1,26 @@
+[bridge]
+  default_adapter = "claude-code"
+  fallback_chain  = ["gemini-cli", "aider", "openai"]
+  cost_optimize   = true
+  parallel        = true
+  max_concurrent  = 4
+
+[bridge.claude_code]
+  enabled  = true
+  priority = 1
+  tasks    = ["architecture", "complex-refactor", "review"]
+
+[bridge.gemini_cli]
+  enabled  = true
+  priority = 2
+  tasks    = ["research", "summarize", "explain"]
+
+[bridge.aider]
+  enabled  = true
+  priority = 3
+  tasks    = ["small-edits", "bug-fix", "rename"]
+
+[bridge.goose]
+  enabled  = true
+  priority = 4
+  tasks    = ["automation", "file-ops", "scripting"]
